@@ -1,4 +1,4 @@
-> ⚠️ **ARCHIVIERT am 16.12.2026** — Deadline 03.12.2026 abgelaufen. Auf Wunsch verlängert → [[../Primäres-Ziel-Aktiv]] (Phase 4, Deadline 13.01.2027). Abschlussbilanz Phase 3: letzte Messung im Repo 19.11. (64,00 kg / KF 16,3 % / Skelettmuskel 54,0 %); Endmessung 03.12. nicht erfasst → bei Phase-4-Start nachholen. Diese Datei bleibt als Referenz erhalten.
+> ⚠️ **ARCHIVIERT am 16.12.2026** — Deadline 03.12.2026 abgelaufen. Auf Wunsch verlängert → [[../Primäres-Ziel-Aktiv]] (Phase 4, Deadline 16.02.2027). Abschlussbilanz Phase 3: letzte Messung im Repo 19.11. (64,00 kg / KF 16,3 % / Skelettmuskel 54,0 %); Endmessung 03.12. nicht erfasst → bei Phase-4-Start nachholen. Diese Datei bleibt als Referenz erhalten.
 
 # Primäres Ziel: Leicht sichtbarer Sixpack – Challenge Phase 3 (Verlängerung)
 

@@ -46,7 +46,7 @@ Konstantinos will **jede Änderung immer auf `main`** gepusht haben, damit er je
 ## Aktuelles Primäres Ziel
 - **Ziel**: Leicht sichtbarer Sixpack (klare Kontur reicht)
 - **Start**: 08.09.2026 (Phase 2 ab 05.10.2026, Phase 3 ab 02.11.2026, Phase 4 ab 16.12.2026)
-- **Deadline**: 13.01.2027 (verlängert am 16.12. von 03.12.; zuvor am 02.11. von 01.11.; zuvor am 06.10. von 04.10.)
+- **Deadline**: 16.02.2027 (verlängert am 16.12. von 03.12. auf 2 Monate; zuvor am 02.11. von 01.11.; zuvor am 06.10. von 04.10.)
 - **Status**: Aktiv – Phase 4
 - Details: `Ziele/Primäres-Ziel-Aktiv.md`
 - Archiviert: `Ziele/Archiv/Sixpack-30.07.2026-ARCHIVIERT.md`, `Ziele/Archiv/Sixpack-Challenge-04.10.2026-ARCHIVIERT.md`, `Ziele/Archiv/Sixpack-Challenge-Phase2-01.11.2026-ARCHIVIERT.md`, `Ziele/Archiv/Sixpack-Challenge-Phase3-03.12.2026-ARCHIVIERT.md`

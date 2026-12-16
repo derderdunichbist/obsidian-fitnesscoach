@@ -9,9 +9,9 @@
 | **Start Phase 2** | 05.10.2026 (Deadline 01.11. → [[Archiv/Sixpack-Challenge-Phase2-01.11.2026-ARCHIVIERT]]) |
 | **Start Phase 3** | 02.11.2026 (Deadline 03.12. → [[Archiv/Sixpack-Challenge-Phase3-03.12.2026-ARCHIVIERT]]) |
 | **Start Phase 4** | 16.12.2026 |
-| **Deadline** | **13.01.2027** (Mittwoch, verlängert am 16.12. von 03.12.) |
+| **Deadline** | **16.02.2027** (Dienstag, 2 Monate ab 16.12.; verlängert am 16.12. von 03.12.) |
 | **Heute** | 16.12.2026 (Phase 4, Tag 1) |
-| **Verbleibende Tage bis Deadline** | **28** |
+| **Verbleibende Tage bis Deadline** | **62** |
 | **Status** | 🟢 Aktiv – Phase 4. Letzter bekannter Stand 19.11.: 64,00 kg / KF 16,3 % / Fett 10,50 kg / Skelettmuskel 54,0 %. Neue Startmessung 16.12. offen. |
 
 ---
@@ -24,14 +24,14 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 
 ---
 
-## Ziele Phase 4 (bis 13.01.2027)
-| Metrik | Referenz (19.11.) | Ziel 13.01. | Warum |
+## Ziele Phase 4 (bis 16.02.2027)
+| Metrik | Referenz (19.11.) | Ziel 16.02. | Warum |
 |--------|------------------|-------------|-------|
-| Körperfett (Waage) | 16,3 % | **≤ 15,5 %** (Zwischenziel ≤ 16,0 % bis ~30.12.) | ~-0,8 % KF → Kontur obere Reihe |
+| Körperfett (Waage) | 16,3 % | **≤ 15,5 %** (Zwischenziel ≤ 16,0 % bis ~03.01.) | ~-0,8 % KF → Kontur obere Reihe |
 | Bauchumfang | 82 cm (20.10.) | **≤ 80 cm** | Ehrlichster Sixpack-Indikator |
 | Gewicht | 64,00 kg | **~63,5–64,0 kg** | -0,1 bis -0,15 kg/Woche netto, Muskel schützen |
 | Skelettmuskel | 54,0 % | **≥ 53,5 %** halten | Muskel nicht opfern |
-| Fotos | – | **Start 16.–17.12.**, Ende 13.01. (Licht/Pose wie 08.09.) | Vorher/Nachher |
+| Fotos | – | **Start 16.–17.12.**, Ende 16.02. (Licht/Pose wie 08.09.) | Vorher/Nachher |
 
 ---
 
@@ -63,10 +63,14 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 | Woche | Zeitraum | Fokus | Erwartung |
 |-------|----------|-------|-----------|
 | 1 | 16.–20.12. | Startmessung (nüchtern wiegen, Bauch, Fotos), 3× Kraft, Fett < 70 g | Basis dokumentiert |
-| 2 | 21.–27.12. | Weihnachten: Protein 150 g+, kein Alkohol-Ausreißer, 3× Kraft | KF ≤ 16,2 % / Bauch ≤ 81 cm |
-| 3 | 28.12.–03.01. | Silvester: max. 1 Getränk, Defizit 450 kcal halten | KF ≤ 16,0 % / Bauch ≤ 80,5 cm |
-| 4 | 04.–10.01. | Core-Fokus, Carbs an Kraft-/Tennis-Tagen | KF ≤ 15,7 % / Bauch ≤ 80 cm |
-| 5 | 11.–13.01. | Peaking: salzarm, Wasser hoch, kein Alkohol, Fotos | KF ≤ 15,5 % / Bauch ≤ 80 cm |
+| 2 | 21.–27.12. | Weihnachten: Protein 150 g+, kein Alkohol-Ausreißer, 3× Kraft | KF ≤ 16,2 % / Bauch ≤ 81,5 cm |
+| 3 | 28.12.–03.01. | Silvester: max. 1 Getränk, Defizit 450 kcal halten | KF ≤ 16,0 % / Bauch ≤ 81 cm |
+| 4 | 04.–10.01. | Core-Fokus, Carbs an Kraft-/Tennis-Tagen | KF ≤ 15,9 % / Bauch ≤ 81 cm |
+| 5 | 11.–17.01. | Zwischenmessung + Fotos, Defizit halten | KF ≤ 15,8 % / Bauch ≤ 80,5 cm |
+| 6 | 18.–24.01. | Protein 150 g+, Fett < 70 g, 3× Kraft | KF ≤ 15,7 % / Bauch ≤ 80,5 cm |
+| 7 | 25.–31.01. | Core 3–4×, Schritte 8.000+ | KF ≤ 15,6 % / Bauch ≤ 80 cm |
+| 8 | 01.–07.02. | Zwischenmessung + Fotos, ggf. Defizit nachjustieren | KF ≤ 15,5 % / Bauch ≤ 80 cm |
+| 9 | 08.–16.02. | Peaking: salzarm, Wasser hoch, kein Alkohol, Fotos | KF ≤ 15,3 % / Bauch ≤ 79,5 cm |
 
 ---
 
