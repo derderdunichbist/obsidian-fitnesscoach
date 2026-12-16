@@ -1,4 +1,4 @@
-# Primäres Ziel: Leicht sichtbarer Sixpack – Challenge Phase 3 (Verlängerung)
+# Primäres Ziel: Leicht sichtbarer Sixpack – Challenge Phase 4 (Verlängerung)
 
 ## Zielübersicht
 | | |
@@ -7,27 +7,31 @@
 | **Nebenziel** | Muskeln halten/aufbauen – Krafttraining 3×/Woche |
 | **Start Phase 1** | 08.09.2026 (Deadline 04.10. → [[Archiv/Sixpack-Challenge-04.10.2026-ARCHIVIERT]]) |
 | **Start Phase 2** | 05.10.2026 (Deadline 01.11. → [[Archiv/Sixpack-Challenge-Phase2-01.11.2026-ARCHIVIERT]]) |
-| **Start Phase 3** | 02.11.2026 |
-| **Deadline** | **03.12.2026** (Donnerstag, verlängert am 02.11. von 01.11.) |
-| **Heute** | 19.11.2026 (Phase 3, Tag 18) |
-| **Verbleibende Tage bis Deadline** | **14** |
-| **Status** | 🟢 Aktiv – Phase 3. Startstand 02.11.: 64,75 kg / KF 16,9 % / Fett ~10,95 kg / Skelettmuskel 53,7 % / Bauch 82 cm (20.10.). |
+| **Start Phase 3** | 02.11.2026 (Deadline 03.12. → [[Archiv/Sixpack-Challenge-Phase3-03.12.2026-ARCHIVIERT]]) |
+| **Start Phase 4** | 16.12.2026 |
+| **Deadline** | **13.01.2027** (Mittwoch, verlängert am 16.12. von 03.12.) |
+| **Heute** | 16.12.2026 (Phase 4, Tag 1) |
+| **Verbleibende Tage bis Deadline** | **28** |
+| **Status** | 🟢 Aktiv – Phase 4. Letzter bekannter Stand 19.11.: 64,00 kg / KF 16,3 % / Fett 10,50 kg / Skelettmuskel 54,0 %. Neue Startmessung 16.12. offen. |
 
 ---
+
+## Bilanz Phase 3 (02.11.–03.12.)
+Endmessung 03.12. nicht erfasst. Letzter Stand 19.11.: 64,00 kg / KF 16,3 % (Start Phase 3: 64,75 kg / 16,9 %) → Richtung stimmt, Ziel KF ≤ 15,5 % / Bauch ≤ 80 cm nicht belegt erreicht.
 
 ## Bilanz Phase 2 (05.10.–01.11.)
 Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF ❌ (16,9 % statt ≤ 16,5 %). Netto seit Baseline 08.09.: **-2,60 kg / -1,7 % KF / -1,58 kg Fett**. Hauptbremsen: 11-Tage-Messlücke, Fertigprodukte/Fett-Ausreißer.
 
 ---
 
-## Ziele Phase 3 (bis 03.12.)
-| Metrik | Startwert 02.11. | Ziel 03.12. | Warum |
+## Ziele Phase 4 (bis 13.01.2027)
+| Metrik | Referenz (19.11.) | Ziel 13.01. | Warum |
 |--------|------------------|-------------|-------|
-| Körperfett (Waage) | 16,9 % | **≤ 15,5 %** (Zwischenziel ≤ 16,5 % bis ~13.11.) | ~-1,0 kg Fett → Kontur obere Reihe |
-| Bauchumfang | 82 cm | **≤ 80 cm** | Ehrlichster Sixpack-Indikator |
-| Gewicht | 64,75 kg | **~64,0–64,5 kg** | -0,1 bis -0,15 kg/Woche netto, Muskel schützen |
-| Skelettmuskel | 53,7 % | **≥ 53,0 %** halten | Muskel nicht opfern |
-| Fotos | – | **02./03.11. Start**, 03.12. Ende (Licht/Pose wie 08.09.) | Vorher/Nachher |
+| Körperfett (Waage) | 16,3 % | **≤ 15,5 %** (Zwischenziel ≤ 16,0 % bis ~30.12.) | ~-0,8 % KF → Kontur obere Reihe |
+| Bauchumfang | 82 cm (20.10.) | **≤ 80 cm** | Ehrlichster Sixpack-Indikator |
+| Gewicht | 64,00 kg | **~63,5–64,0 kg** | -0,1 bis -0,15 kg/Woche netto, Muskel schützen |
+| Skelettmuskel | 54,0 % | **≥ 53,5 %** halten | Muskel nicht opfern |
+| Fotos | – | **Start 16.–17.12.**, Ende 13.01. (Licht/Pose wie 08.09.) | Vorher/Nachher |
 
 ---
 
@@ -58,11 +62,11 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 ## Wochenziele
 | Woche | Zeitraum | Fokus | Erwartung |
 |-------|----------|-------|-----------|
-| 1 | 02.–08.11. | Fotos + Bauchumfang, 3× Kraft, 0 Fertigprodukte | KF ≤ 16,7 % / Bauch ≤ 82 cm |
-| 2 | 09.–15.11. | Protein 150 g+ täglich, Defizit 450 kcal | KF ≤ 16,5 % / Bauch ≤ 81,5 cm |
-| 3 | 16.–22.11. | Core-Fokus, Alkohol max. 1×/Woche | KF ≤ 16,2 % / Bauch ≤ 81 cm |
-| 4 | 23.–29.11. | Defizit halten, Carbs an Kraft-Tagen | KF ≤ 15,8 % / Bauch ≤ 80,5 cm |
-| 5 | 30.11.–03.12. | Peaking: salzarm, Wasser hoch, kein Alkohol | KF ≤ 15,5 % / Bauch ≤ 80 cm / Fotos |
+| 1 | 16.–20.12. | Startmessung (nüchtern wiegen, Bauch, Fotos), 3× Kraft, Fett < 70 g | Basis dokumentiert |
+| 2 | 21.–27.12. | Weihnachten: Protein 150 g+, kein Alkohol-Ausreißer, 3× Kraft | KF ≤ 16,2 % / Bauch ≤ 81 cm |
+| 3 | 28.12.–03.01. | Silvester: max. 1 Getränk, Defizit 450 kcal halten | KF ≤ 16,0 % / Bauch ≤ 80,5 cm |
+| 4 | 04.–10.01. | Core-Fokus, Carbs an Kraft-/Tennis-Tagen | KF ≤ 15,7 % / Bauch ≤ 80 cm |
+| 5 | 11.–13.01. | Peaking: salzarm, Wasser hoch, kein Alkohol, Fotos | KF ≤ 15,5 % / Bauch ≤ 80 cm |
 
 ---
 
