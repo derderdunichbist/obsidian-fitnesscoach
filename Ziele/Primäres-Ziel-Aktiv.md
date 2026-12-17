@@ -1,10 +1,11 @@
-# Primäres Ziel: Leicht sichtbarer Sixpack – Challenge Phase 4 (Verlängerung)
+# Primäres Ziel: Leicht sichtbarer Sixpack – Phase 4 (Recomposition, Gewicht halten)
 
 ## Zielübersicht
 | | |
 |---|---|
 | **Ziel** | Leicht sichtbarer Sixpack (klare Kontur reicht – kein Wettkampf-Shredded) |
 | **Nebenziel** | Muskeln halten/aufbauen – Krafttraining 3×/Woche |
+| **Strategie ab 17.12.** | **Recomposition statt Abnehmen**: Gewicht halten (oder +0,3–0,5 kg), kein Kaloriendefizit, Bauchmuskeln gezielt aufbauen. Grund: bei 15,8 % KF / 63,2 kg ist weiteres Abnehmen unerwünscht (kein „dünn/abgemagert“). |
 | **Start Phase 1** | 08.09.2026 (Deadline 04.10. → [[Archiv/Sixpack-Challenge-04.10.2026-ARCHIVIERT]]) |
 | **Start Phase 2** | 05.10.2026 (Deadline 01.11. → [[Archiv/Sixpack-Challenge-Phase2-01.11.2026-ARCHIVIERT]]) |
 | **Start Phase 3** | 02.11.2026 (Deadline 03.12. → [[Archiv/Sixpack-Challenge-Phase3-03.12.2026-ARCHIVIERT]]) |
@@ -25,8 +26,18 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 ---
 
 ## Ziele Phase 4 (bis 16.02.2027)
-| Metrik | Referenz (19.11.) | Ziel 16.02. | Warum |
-|--------|------------------|-------------|-------|
+| Metrik | Referenz (17.12.) | Ziel 16.02. | Warum |
+|--------|-------------------|-------------|-------|
+| Gewicht | 63,20 kg | **63,0–64,0 kg** (leichter Plus ok) | Nicht weiter abnehmen |
+| Körperfett (Waage) | 15,8 % | **≤ 15,8 % halten, ideal ≤ 15,3 %** | Fett nicht steigen lassen; Verbesserung kommt über Muskel |
+| Bauchumfang | 82 cm (20.10.) | **≤ 81 cm, nicht steigen** | Ehrlichster Sixpack-Indikator |
+| Skelettmuskel / Muskelmasse | 54,4 % / 50,60 kg | **≥ 54,0 % / ≥ 50,6 kg, ideal +0,5 kg** | Muskelaufbau, v. a. Bauch |
+| Kraft | – | **Progression bei Cable-Crunch, Beinheben, Hauptübungen** | Dickere Bauchmuskeln zeichnen sich früher ab |
+| Fotos | – | **Start 17.–19.12.**, Zwischenfoto 17.01., Ende 16.02. (gleiches Licht/Pose wie 08.09.) | Sichtbarkeit zählt, nicht die Waage |
+
+**Abbruch-/Korrekturregel:** Steigen Bauchumfang **und** KF > 16,5 %, dann -150–200 kcal/Tag. Sind die Bauchmuskeln Mitte Februar noch nicht sichtbar genug: danach kurzer, kleiner Cut (0,5–1 kg) auf besserem Muskelfundament – nur nach Rücksprache.
+
+--------|------------------|-------------|-------|
 | Körperfett (Waage) | 16,3 % (**17.12.: 15,8 %** ✅ Zwischenziel) | **≤ 15,5 %** | ~-0,8 % KF → Kontur obere Reihe |
 | Bauchumfang | 82 cm (20.10.) | **≤ 80 cm** | Ehrlichster Sixpack-Indikator |
 | Gewicht | 64,00 kg (**17.12.: 63,20 kg**) | **~63,0–64,0 kg halten** | -0,1 bis -0,15 kg/Woche netto, Muskel schützen |
@@ -38,7 +49,7 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 ## Strategie – was anders wird als in Phase 1
 
 ### 1. Ernährung
-- Defizit **450–600 kcal/Tag** – bei sehr viel Bewegung (>700 kcal Move) Carbs nachlegen statt Defizit ausufern lassen
+- **Kalorien auf Erhalt: ~2.300–2.500 kcal/Tag** (kein Defizit); an Gym-/Tennis-Tagen +100–200 kcal, Extra aus Carbs + Protein
 - **Protein 150 g+ täglich** (06.10. mit 195 g zeigt, dass es geht)
 - **Fett < 70 g**
 - **Fertigprodukte (Nuggets, Saucen, Fast Food) max. 1×/Woche** – ⚠️ **Prepmymeal zählt NICHT dazu** (vollwertige Mahlzeit) – sonst frisch: Hähnchen/Pute/Fisch + Reis/Kartoffeln + Gemüse
@@ -47,6 +58,7 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 - → [[../Ernährung/Ernährungsplan]]
 
 ### 2. Training
+- **Bauchtraining 2–3×/Woche schwer** (8–15 Wdh., progressive Überlastung): Cable-Crunch, hängendes Beinheben, Ab-Wheel – wie jede andere Muskelgruppe, nicht nur Planks/Circuits
 - **Krafttraining 3×/Woche fix** (Ganzkörper, progressive Überlastung) – fix beibehalten
 - Tennis/Padel zusätzlich, zählt voll
 - **Schritte 8.000+/Tag**
@@ -59,9 +71,20 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 
 ---
 
-## Wochenziele
+## Wochenziele (Recomposition)
 | Woche | Zeitraum | Fokus | Erwartung |
 |-------|----------|-------|-----------|
+| 1 | 17.–20.12. | Startfotos + Bauchumfang (Mo/Fr nüchtern), Erhalt ~2.400 kcal, Protein 150 g+ | Basis dokumentiert |
+| 2 | 21.–27.12. | Weihnachten: Erhalt, kein Alkohol-Ausreißer, 3× Kraft + 2× schwere Bauchübungen | Gewicht 63–64 kg |
+| 3 | 28.12.–03.01. | Silvester: max. 1 Getränk, Erhalt halten | KF ≤ 16,0 % / Bauch ≤ 82 cm |
+| 4 | 04.–10.01. | Bauch-Fokus: 3× schwere Bauchübungen, Gewichte steigern | Muskel ≥ 50,6 kg |
+| 5 | 11.–17.01. | Zwischenmessung + Zwischenfoto 17.01., Kurs prüfen (Umfang/KF) | Bauch ≤ 81,5 cm |
+| 6 | 18.–24.01. | Protein 150 g+, 3× Kraft, Progression | KF ≤ 15,8 % |
+| 7 | 25.–31.01. | Bauch 3×, Schritte 8.000+ | Bauch ≤ 81 cm |
+| 8 | 01.–07.02. | Zwischenmessung + Fotos, ggf. ±150 kcal nachjustieren | Kurs bestätigt |
+| 9 | 08.–16.02. | Peaking: salzarm, Wasser hoch, kein Alkohol, Endfotos + Entscheidung nächster Schritt | KF ≤ 15,5 %, Foto-Vergleich |
+
+-------|----------|-------|-----------|
 | 1 | 16.–20.12. | Startmessung (nüchtern wiegen, Bauch, Fotos), 3× Kraft, Fett < 70 g | Basis dokumentiert |
 | 2 | 21.–27.12. | Weihnachten: Protein 150 g+, kein Alkohol-Ausreißer, 3× Kraft | KF ≤ 16,2 % / Bauch ≤ 81,5 cm |
 | 3 | 28.12.–03.01. | Silvester: max. 1 Getränk, Defizit 450 kcal halten | KF ≤ 16,0 % / Bauch ≤ 81 cm |
