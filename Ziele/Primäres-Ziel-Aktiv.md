@@ -37,12 +37,6 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 
 **Abbruch-/Korrekturregel:** Steigen Bauchumfang **und** KF > 16,5 %, dann -150–200 kcal/Tag. Sind die Bauchmuskeln Mitte Februar noch nicht sichtbar genug: danach kurzer, kleiner Cut (0,5–1 kg) auf besserem Muskelfundament – nur nach Rücksprache.
 
---------|------------------|-------------|-------|
-| Körperfett (Waage) | 16,3 % (**17.12.: 15,8 %** ✅ Zwischenziel) | **≤ 15,5 %** | ~-0,8 % KF → Kontur obere Reihe |
-| Bauchumfang | 82 cm (20.10.) | **≤ 80 cm** | Ehrlichster Sixpack-Indikator |
-| Gewicht | 64,00 kg (**17.12.: 63,20 kg**) | **~63,0–64,0 kg halten** | -0,1 bis -0,15 kg/Woche netto, Muskel schützen |
-| Skelettmuskel | 54,0 % (**17.12.: 54,4 %**) | **≥ 53,5 %** halten | Muskel nicht opfern |
-| Fotos | – | **Start 16.–17.12.**, Ende 16.02. (Licht/Pose wie 08.09.) | Vorher/Nachher |
 
 ---
 
@@ -84,16 +78,6 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 | 8 | 01.–07.02. | Zwischenmessung + Fotos, ggf. ±150 kcal nachjustieren | Kurs bestätigt |
 | 9 | 08.–16.02. | Peaking: salzarm, Wasser hoch, kein Alkohol, Endfotos + Entscheidung nächster Schritt | KF ≤ 15,5 %, Foto-Vergleich |
 
--------|----------|-------|-----------|
-| 1 | 16.–20.12. | Startmessung (nüchtern wiegen, Bauch, Fotos), 3× Kraft, Fett < 70 g | Basis dokumentiert |
-| 2 | 21.–27.12. | Weihnachten: Protein 150 g+, kein Alkohol-Ausreißer, 3× Kraft | KF ≤ 16,2 % / Bauch ≤ 81,5 cm |
-| 3 | 28.12.–03.01. | Silvester: max. 1 Getränk, Defizit 450 kcal halten | KF ≤ 16,0 % / Bauch ≤ 81 cm |
-| 4 | 04.–10.01. | Core-Fokus, Carbs an Kraft-/Tennis-Tagen | KF ≤ 15,9 % / Bauch ≤ 81 cm |
-| 5 | 11.–17.01. | Zwischenmessung + Fotos, Defizit halten | KF ≤ 15,8 % / Bauch ≤ 80,5 cm |
-| 6 | 18.–24.01. | Protein 150 g+, Fett < 70 g, 3× Kraft | KF ≤ 15,7 % / Bauch ≤ 80,5 cm |
-| 7 | 25.–31.01. | Core 3–4×, Schritte 8.000+ | KF ≤ 15,6 % / Bauch ≤ 80 cm |
-| 8 | 01.–07.02. | Zwischenmessung + Fotos, ggf. Defizit nachjustieren | KF ≤ 15,5 % / Bauch ≤ 80 cm |
-| 9 | 08.–16.02. | Peaking: salzarm, Wasser hoch, kein Alkohol, Fotos | KF ≤ 15,3 % / Bauch ≤ 79,5 cm |
 
 ---
 
