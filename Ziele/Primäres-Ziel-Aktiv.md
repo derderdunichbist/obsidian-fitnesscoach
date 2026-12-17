@@ -10,9 +10,9 @@
 | **Start Phase 3** | 02.11.2026 (Deadline 03.12. → [[Archiv/Sixpack-Challenge-Phase3-03.12.2026-ARCHIVIERT]]) |
 | **Start Phase 4** | 16.12.2026 |
 | **Deadline** | **16.02.2027** (Dienstag, 2 Monate ab 16.12.; verlängert am 16.12. von 03.12.) |
-| **Heute** | 16.12.2026 (Phase 4, Tag 1) |
-| **Verbleibende Tage bis Deadline** | **62** |
-| **Status** | 🟢 Aktiv – Phase 4. Letzter bekannter Stand 19.11.: 64,00 kg / KF 16,3 % / Fett 10,50 kg / Skelettmuskel 54,0 %. Neue Startmessung 16.12. offen. |
+| **Heute** | 17.12.2026 (Phase 4, Tag 2) |
+| **Verbleibende Tage bis Deadline** | **61** |
+| **Status** | 🟢 Aktiv – Phase 4. Startmessung 17.12.: 63,20 kg / KF 15,8 % / Fett 10,00 kg / Skelettmuskel 54,4 % (Allzeit-Tiefs). Noch -0,3 % KF bis Ziel. |
 
 ---
 
@@ -27,10 +27,10 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 ## Ziele Phase 4 (bis 16.02.2027)
 | Metrik | Referenz (19.11.) | Ziel 16.02. | Warum |
 |--------|------------------|-------------|-------|
-| Körperfett (Waage) | 16,3 % | **≤ 15,5 %** (Zwischenziel ≤ 16,0 % bis ~03.01.) | ~-0,8 % KF → Kontur obere Reihe |
+| Körperfett (Waage) | 16,3 % (**17.12.: 15,8 %** ✅ Zwischenziel) | **≤ 15,5 %** | ~-0,8 % KF → Kontur obere Reihe |
 | Bauchumfang | 82 cm (20.10.) | **≤ 80 cm** | Ehrlichster Sixpack-Indikator |
-| Gewicht | 64,00 kg | **~63,5–64,0 kg** | -0,1 bis -0,15 kg/Woche netto, Muskel schützen |
-| Skelettmuskel | 54,0 % | **≥ 53,5 %** halten | Muskel nicht opfern |
+| Gewicht | 64,00 kg (**17.12.: 63,20 kg**) | **~63,0–64,0 kg halten** | -0,1 bis -0,15 kg/Woche netto, Muskel schützen |
+| Skelettmuskel | 54,0 % (**17.12.: 54,4 %**) | **≥ 53,5 %** halten | Muskel nicht opfern |
 | Fotos | – | **Start 16.–17.12.**, Ende 16.02. (Licht/Pose wie 08.09.) | Vorher/Nachher |
 
 ---

@@ -52,6 +52,7 @@
 | 08.11.2026 | 64.65 | 16.8 | 10.85 | 53.80 | — | 1531 | Phase 3 Tag 7 (So, 10:03) – 🔶 Leichter Rückschlag ggü. Allzeit-Tief 06.11.: +0,30 kg, Fett +0,20 kg (10,65→10,85), KF 16,8 % (+0,2) = Stand 04.11./20.10. Subkutan 15,3 % (+0,1), Visceral 3→4. Skelettmuskel 53,8 % / Wasser 60,1 % / Protein 19,0 % hoch; FFM 53,80 / Muskelmasse 51,10 (+0,10). Knochen 2,69 / BMR 1531 / BMI 20,6 / Metab. Alter 26. Messung ~2 h später als sonst. Bauchumfang nicht gemessen (Ref 20.10.: 82 cm) |
 | 16.11.2026 | 63.95 | 16.3 | 10.45 | 53.50 | — | 1526 | Phase 3 Tag 15 (Mo, 07:44) – 📉 Allzeit-Tiefs: Gewicht -0,40 kg ggü. 06.11. (-0,70 ggü. 08.11.), Fett 10,65→10,45 (abgeleitet Gewicht-FFM), KF 16,3 % (-0,3), Subkutan 14,9 % (-0,3, erstmals unter 15), Visceral 3. Skelettmuskel 54,0 % / Wasser 60,4 % / Protein 19,1 % Höchststände. FFM 53,50 (-0,20) / Muskelmasse 50,90 (-0,20) = beobachten (Muskel-% steigt, vermutl. Wasser/Glykogen). Knochen 2,68 / BMR 1526 / BMI 20,4 / Metab. Alter 27. Bauchumfang nicht gemessen (Ref 20.10.: 82 cm); keine Messung 09.–15.11. |
 | 19.11.2026 | 64.00 | 16.3 | 10.50 | 53.50 | — | 1527 | Phase 3 Tag 18 (Do, 06:42) – ⏸️ Stabil auf Allzeit-Tief-Niveau ggü. 16.11.: Gewicht +0,05, Fett +0,05 (abgeleitet Gewicht-FFM) = Rauschen nach Tennis 17.11. + Gym/Sauna 18.11. KF 16,3 % / Subkutan 14,9 % / Visceral 3 / Skelettmuskel 54,0 % / Wasser 60,4 % / FFM 53,50 / Muskelmasse 50,90 unverändert. Protein 19,2 % (+0,1, Höchststand). Knochen 2,68 / BMR 1527 / BMI 20,4 / Metab. Alter 27. Bauchumfang nicht gemessen (Ref 20.10.: 82 cm) |
+| 17.12.2026 | 63.20 | 15.8 | 10.00 | 53.20 | — | 1519 | Phase 4 Tag 2 (Do, 07:38) – 📉 Allzeit-Tiefs auf ganzer Linie ggü. 19.11.: Gewicht -0,80 kg (altes Tief 63,95), Fett 10,50→10,00 (abgeleitet Gewicht-FFM), KF 15,8 % (-0,5, erstmals unter 16), Subkutan 14,5 % (-0,4). Skelettmuskel 54,4 % (Höchststand) / Wasser 60,8 % (Höchststand) / Protein 19,2 %; FFM 53,20 (-0,30) / Muskelmasse 50,60 (-0,30) = Wasser/Glykogen, beobachten. Visceral 3 / Knochen 2,66 / BMR 1519 / BMI 20,2 / Metab. Alter 27. Bauchumfang nicht gemessen (Ref 20.10.: 82 cm); Lücke 19.11.→17.12. (28 Tage) |
 
 → Rohdaten: `[[../data/koerperwerte.csv]]`
 
@@ -912,6 +913,21 @@ Noch **0.40 kg über dem Juli-Allzeit-Tief (23.07.: 66.35)**. Der Whoosh hat ger
 | Visceral / Knochen / BMR | 4 / 2.70 / 1537 | 4 / 2.69 / 1532 | 0 / -0.01 / -5 | Stabil |
 
 **Fazit:** Der Rebound vom 31.10. ist weg (-0,35 kg Fett), trotz 2× Cordon Bleu am Deadline-Tag – Salz-Wasser blieb aus. Netto seit Baseline 08.09.: **-2,60 kg / -1,7 % KF / -1,58 kg Fett**. Status zur Deadline (01.11.): Gewicht ✅, Skelettmuskel ✅, Bauch ✅ (82 cm, 20.10.), KF ❌ (16,9 statt ≤ 16,5 %) – 3 von 4 Zielen, KF knapp verfehlt.
+
+---
+
+### 19.11. → 17.12. (Phase 3 Tag 18 → Phase 4 Tag 2) — 📉 Allzeit-Tiefs nach 28 Tagen Messlücke
+
+| Metrik | 19.11. | 17.12. | Δ | Bewertung |
+|--------|--------|--------|---|-----------|
+| Gewicht | 64.00 | 63.20 | -0.80 | 🟢 Allzeit-Tief (altes Tief 63.95), unter Phase-4-Korridor 63,5–64,0 |
+| Körperfett / Fettmasse | 16.3 / 10.50 | 15.8 / 10.00 | -0.5 / -0.50 | 🟢 Zwischenziel ≤ 16,0 % erreicht, Ziel ≤ 15,5 % noch -0,3 Pkt |
+| Subkutanfett | 14.9 | 14.5 | -0.4 | 🟢 |
+| FFM / Muskelmasse | 53.50 / 50.90 | 53.20 / 50.60 | -0.30 / -0.30 | 🟡 Wasser/Glykogen (Muskel-% steigt), beobachten |
+| Skelettmuskel / Wasser / Protein | 54.0 / 60.4 / 19.2 | 54.4 / 60.8 / 19.2 | +0.4 / +0.4 / 0 | 🟢 Höchststände |
+| Visceral / Knochen / BMR | 3 / 2.68 / 1527 | 3 / 2.66 / 1519 | 0 / -0.02 / -8 | Stabil |
+
+**Fazit:** Die Pause hat nicht geschadet – Fett -0,50 kg, Muskel-% auf Höchststand. Netto seit Baseline 08.09.: **-4,15 kg / -2,8 % KF / -2,53 kg Fett**; FFM -1,60 kg (überwiegend Wasser/Glykogen, Skelettmuskel-% +1,8). KF-Ziel ≤ 15,5 % ≈ noch -0,2 kg Fett (bei 61 Tagen Restzeit gut machbar). **Korrektur:** Gewicht nicht weiter drücken – FFM stabil halten (Protein 150 g+, Kraft 3×/Wo), Bauchumfang am Montag nüchtern messen (letzter Wert 82 cm, 20.10.).
 
 ---
 
