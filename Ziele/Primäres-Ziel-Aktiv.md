@@ -13,7 +13,7 @@
 | **Deadline** | **16.02.2027** (Dienstag, 2 Monate ab 16.12.; verlängert am 16.12. von 03.12.) |
 | **Heute** | 17.12.2026 (Phase 4, Tag 2) |
 | **Verbleibende Tage bis Deadline** | **61** |
-| **Status** | 🟢 Aktiv – Phase 4. Startmessung 17.12.: 63,20 kg / KF 15,8 % / Fett 10,00 kg / Skelettmuskel 54,4 % (Allzeit-Tiefs). Noch -0,3 % KF bis Ziel. |
+| **Status** | 🟢 Aktiv – Phase 4. Startmessung 17.12.: 63,20 kg / KF 15,8 % / Fett 10,00 kg / Bauch 80 cm / Skelettmuskel 54,4 % (Allzeit-Tiefs). Noch -0,3 % KF bis Ziel. |
 
 ---
 
@@ -30,12 +30,12 @@ Gewicht ✅ (64,75 kg) · Skelettmuskel ✅ (53,7 %) · Bauch ✅ (82 cm) · KF 
 |--------|-------------------|-------------|-------|
 | Gewicht | 63,20 kg | **63,0–64,0 kg** (leichter Plus ok) | Nicht weiter abnehmen |
 | Körperfett (Waage) | 15,8 % | **≤ 15,8 % halten, ideal ≤ 15,3 %** | Fett nicht steigen lassen; Verbesserung kommt über Muskel |
-| Bauchumfang | 82 cm (20.10.) | **≤ 81 cm, nicht steigen** | Ehrlichster Sixpack-Indikator |
+| Bauchumfang | **80 cm (17.12.)** ✅ (zuvor 82 cm, 20.10.) | **≤ 80 cm halten** | Ehrlichster Sixpack-Indikator |
 | Skelettmuskel / Muskelmasse | 54,4 % / 50,60 kg | **≥ 54,0 % / ≥ 50,6 kg, ideal +0,5 kg** | Muskelaufbau, v. a. Bauch |
 | Kraft | – | **Progression bei Cable-Crunch, Beinheben, Hauptübungen** | Dickere Bauchmuskeln zeichnen sich früher ab |
 | Fotos | – | **Start 17.–19.12.**, Zwischenfoto 17.01., Ende 16.02. (gleiches Licht/Pose wie 08.09.) | Sichtbarkeit zählt, nicht die Waage |
 
-**Abbruch-/Korrekturregel:** Steigen Bauchumfang **und** KF > 16,5 %, dann -150–200 kcal/Tag. Sind die Bauchmuskeln Mitte Februar noch nicht sichtbar genug: danach kurzer, kleiner Cut (0,5–1 kg) auf besserem Muskelfundament – nur nach Rücksprache.
+**Abbruch-/Korrekturregel:** Steigen Bauchumfang (> 81 cm) **und** KF > 16,5 %, dann -150–200 kcal/Tag. Sind die Bauchmuskeln Mitte Februar noch nicht sichtbar genug: danach kurzer, kleiner Cut (0,5–1 kg) auf besserem Muskelfundament – nur nach Rücksprache.
 
 
 ---
